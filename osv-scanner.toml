@@ -2,3 +2,7 @@
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 reason = "minimatch ReDoS via typescript-eslint — lint tooling only, never shipped; no fix released upstream yet"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch escape() correctness via typescript-eslint (^10.2.2) — dev-only lint tooling; fix only in 11.0.8, outside the ^10 constraint"

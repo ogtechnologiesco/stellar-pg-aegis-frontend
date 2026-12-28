@@ -164,5 +164,5 @@ Verification before finishing a change: `npm run lint && npm run build`.
 
 ### Known audit note
 
-`npm audit` reports a moderate `minimatch` advisory (GHSA-g3hv-75wg-m249) via `typescript-eslint` (dev-only, lint tooling).
-The fix requires minimatch 11.x, which `typescript-eslint` does not yet accept; revisit when it updates.
+`npm audit` reports moderate `minimatch` advisories (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4) via `typescript-eslint` (dev-only, lint tooling).
+The fixes require minimatch 11.x, which `typescript-eslint`'s `^10.2.2` constraint does not accept; revisit when it updates.

@@ -152,7 +152,7 @@ jobs:
       - name: Upload govulncheck SARIF
         if: steps.govc.outputs.sarif == 'true'
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: govc-results.sarif
           category: govulncheck
@@ -280,7 +280,7 @@ jobs:
       - name: Upload reachsec SARIF
         if: inputs.sarif-upload && steps.rust.outputs.reachable != '0' && steps.rust.outputs.reachable != '' && hashFiles('reachsec.sarif') != ''
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: reachsec.sarif
           category: rust-reach
@@ -342,7 +342,7 @@ jobs:
       - name: Upload Semgrep SARIF
         if: inputs.sarif-upload && hashFiles('semgrep.sarif') != ''
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: semgrep.sarif
           category: semgrep
@@ -423,7 +423,7 @@ jobs:
       - name: Upload Scout SARIF
         if: inputs.sarif-upload && steps.scout.outputs.count != '' && hashFiles('scout.sarif') != ''
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: scout.sarif
           category: scout
